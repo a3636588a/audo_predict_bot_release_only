@@ -1,6 +1,6 @@
 {
-  "version": "1.6.42",
-  "summary": "新增永續領先EV V3微結構模型、ETH 5m V3並行功能及BTC／ETH模型資產；整合多通道行情、即時通道狀態與ETH訂單紀錄。同步Predict.fun滑價預設與指定路徑持倉預查調整；Updater維持原版。",
-  "url": "https://github.com/a3636588a/audo_predict_bot_release_only/releases/download/v1.6/BinancePredictionTool_v1.6.42.zip",
-  "sha256": "5fff1606a61b8a8e5cb16bcaa085351dea0b90cbb069499b98138b4b29565bb6"
+  "version": "1.6.43",
+  "summary": "修正ETH並行買入委託簿快取，與BTC依marketId分別取用WS報價，關閉及換場僅清理自己的feed；ETH背景檢查間隔調為0.1秒。其他策略、模型與Updater維持原版。",
+  "url": "https://github.com/a3636588a/audo_predict_bot_release_only/releases/download/v1.6/BinancePredictionTool_v1.6.43.zip",
+  "sha256": "8d37b9e1ba0bd658831b74c4a418a0ef0d580f1361a975ac21295be7cc28008a"
 }
