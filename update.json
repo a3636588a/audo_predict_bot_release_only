@@ -1,6 +1,6 @@
 {
-  "version": "1.6.41",
-  "summary": "新增單調約束量價模式、自適應接力與永續合約領先EV模式，整合對應行情、原生下單與模型資產。模型觀察及影子止損評分區改為預設收合，等待最高買價時顯示原因。Updater維持原版。",
-  "url": "https://github.com/a3636588a/audo_predict_bot_release_only/releases/download/v1.6/BinancePredictionTool_v1.6.41.zip",
-  "sha256": "7fbd91c847193f4a7491719dabb916b6b21b28c4bb10ae901acab601b0c0c0a3"
+  "version": "1.6.42",
+  "summary": "新增永續領先EV V3微結構模型、ETH 5m V3並行功能及BTC／ETH模型資產；整合多通道行情、即時通道狀態與ETH訂單紀錄。同步Predict.fun滑價預設與指定路徑持倉預查調整；Updater維持原版。",
+  "url": "https://github.com/a3636588a/audo_predict_bot_release_only/releases/download/v1.6/BinancePredictionTool_v1.6.42.zip",
+  "sha256": "5fff1606a61b8a8e5cb16bcaa085351dea0b90cbb069499b98138b4b29565bb6"
 }
