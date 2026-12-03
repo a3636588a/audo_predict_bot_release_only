@@ -1,6 +1,6 @@
 {
-  "version": "1.6.43",
-  "summary": "修正ETH並行買入委託簿快取，與BTC依marketId分別取用WS報價，關閉及換場僅清理自己的feed；ETH背景檢查間隔調為0.1秒。其他策略、模型與Updater維持原版。",
-  "url": "https://github.com/a3636588a/audo_predict_bot_release_only/releases/download/v1.6/BinancePredictionTool_v1.6.43.zip",
-  "sha256": "8d37b9e1ba0bd658831b74c4a418a0ef0d580f1361a975ac21295be7cc28008a"
+  "version": "1.6.44",
+  "summary": "BTC／ETH V3新增進場過濾：買價至少35¢、wsig不高於2bps、基準分數與盤口偏差不超過0.30；改善ETH委託簿連線狀態與顯示快照。交易報價新鮮度與Updater維持原版。",
+  "url": "https://github.com/a3636588a/audo_predict_bot_release_only/releases/download/v1.6/BinancePredictionTool_v1.6.44.zip",
+  "sha256": "1b54b2d0fcbaf5457a8a5bac07797d0bd596dbedd76adc73324cbce750f393b0"
 }
